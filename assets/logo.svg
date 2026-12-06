@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" role="img" aria-label="Shala Installationen GmbH">
+  <text x="-4" y="202" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="190" fill="#1d4fb8" letter-spacing="-2">Shala</text>
+  <text x="2" y="274" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="46" fill="#161616" textLength="505" lengthAdjust="spacing">Installationen GmbH</text>
+  <path transform="translate(725 170) scale(3.625) rotate(-45) translate(-32 -32)" fill="#1d4fb8" fill-rule="evenodd" d="M0 0H64V19H52.5V11.5H11.5V27H17V17H29V27H35V17H47V27H64V64H0V45H11.5V52.5H52.5V37H47V47H35V37H29V47H17V37H0Z
+    M19 19H27V29H37V19H45V45H37V35H27V45H19Z"/>
+</svg>
